@@ -8,10 +8,12 @@ En ja, er zijn [ALT0PAGE_alternatieven].
 ## Artikelen
 
 - [Amerikaanse staten eisen tot 1,2 biljoen euro van Meta: 'apps zijn verslavend'](https://tweakers.net/nieuws/251106/amerikaanse-staten-eisen-tot-1-komma-2-biljoen-euro-van-meta-apps-zijn-verslavend.html)
+- [Artists are quitting Instagram and Facebook over fears AI will steal their work](https://edition.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook)
 - [As Meta bets big on Muse AI agent, early safety mishaps surface](https://www.bnnbloomberg.ca/business/company-news/2026/11/18/as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface/)
 - [BanRay.eu — Your face is not inventory](https://banray.eu/en/index.html)
 - [Bekende artiest keert zich tegen AI-brillen op door Ray-Ban gesponsord festival](https://tweakers.net/geek/250010/bekende-artiest-keert-zich-tegen-ai-brillen-op-door-ray-ban-gesponsord-festival.html)
 - [Belgische koningshuis vraagt Facebook nepvideo's kroonprinses te verwijderen](https://tweakers.net/nieuws/246250/belgische-koningshuis-vraagt-facebook-nepvideos-kroonprinses-te-verwijderen.html)
+- [Camerabril stuurt ongefilterde foto's naar Meta](https://www.consumentenbond.nl/acties-claims/nieuws/2026/metabril-stuurt-ongefilterde-fotos-naar-meta)
 - [Careless People](https://en.wikipedia.org/wiki/Careless_People)
 - [Censuur door Meta? Na het blokkeren van lhbti-accounts willen politici uitleg](https://nos.nl/artikel/2594321-censuur-door-meta-na-het-blokkeren-van-lhbti-accounts-willen-politici-uitleg)
 - [Consumentenbond: Google, Meta en TikTok laten malafide advertenties staan](https://www.security.nl/posting/937625/Consumentenbond%3A+Google%2C+Meta+en+TikTok+laten+malafide+advertenties+staan)
