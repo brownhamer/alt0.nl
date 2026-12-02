@@ -69,6 +69,7 @@ Deze moet ik nog eens proberen, lijken me wel handig.
 - [Defuse](https://flathub.org/en/apps/io.github.shonebinu.Defuse) &raquo; "Remove image backgrounds locally".
 - [Errands](https://flathub.org/en/apps/io.github.mrvladus.List) &raquo; "Manage your tasks".
 - [Gitte](https://codeberg.org/ckruse/gitte)
+- [Logolig](https://flathub.org/en-GB/apps/io.github.nabbisen.Logolig)
 - [Metadata Cleaner](https://flathub.org/en/apps/io.gitlab.metadatacleaner.metadatacleaner) &raquo; "View and clean metadata in files".
 - [Mimick](https://flathub.org/en/apps/dev.nicx.mimick) &raquo; "Back up and browse your photos".
 - [Pins](https://flathub.org/en/apps/io.github.fabrialberio.pinapp) &raquo; "Create and edit app shortcuts".
