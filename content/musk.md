@@ -8,8 +8,6 @@ Deze meneer meent dat alle tiener ideetjes gewoon een goed idee zijn, wat de gev
 Een bedrijf dat een mooie 'revolutie' heeft gestart richting electrische auto's.
 Alleen jammer dat de baas gaandeweg wat minder prettig is geworden en bijzondere keuzes heeft gemaakt.
 
-## FSD
-
 - [Denemarken: bijna de helft Tesla Model Y afgekeurd](https://www.dagelijksauto.nl/autonieuws/denemarken-bijna-de-helft-tesla-model-y-afgekeurd/)
 - [Deze Tesla gaat het vaakst stuk van alle geteste autos in de laatste tien jaar](https://www.bright.nl/nieuws/1718186/deze-tesla-gaat-het-vaakst-stuk-van-alle-geteste-auto-s-in-de-laatste-tien-jaar.html)
 - [How Self-Driving Cars will Destroy Cities (and what to do about it)](https://youtu.be/040ejWnFkj0?si=p8-gtRIRx-siUOtN)
@@ -27,6 +25,12 @@ Alleen jammer dat de baas gaandeweg wat minder prettig is geworden en bijzondere
 - [US probes driver assistance software in 2.9 million Tesla vehicles over traffic violations](https://www.reuters.com/business/autos-transportation/us-opens-probe-into-28-million-tesla-vehicles-over-traffic-violations-when-using-2025-10-09/)
 - [Vlaamse minister liet Tesla FSD toe ondanks interne waarschuwingen](https://tweakers.net/nieuws/250032/vlaamse-minister-liet-tesla-fsd-toe-ondanks-interne-waarschuwingen.html)
 - [Why I Had to Quit Using Tesla Full Self-Driving](https://www.motortrend.com/reviews/2023-tesla-model-y-long-range-yearlong-review-full-self-driving-danger)
+
+## Starlink
+
+Je weet wel die streepjes in de lucht waar je vroeger sterren kon zien.
+
+- [Iran Used Elon Musk’s Starlink to Attack American Troops. He Knew in March and Said Nothing.](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
 
 ## X
 
