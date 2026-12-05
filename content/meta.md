@@ -53,6 +53,7 @@ En ja, er zijn [ALT0PAGE_alternatieven].
 - [Meta krijgt 265 miljoen euro AVG-boete om gescrapete data van 533 miljoen users](https://tweakers.net/nieuws/203926/meta-krijgt-265-miljoen-euro-avg-boete-om-gescrapete-data-van-533-miljoen-users.html)
 - [Meta krijgt boete van 25 miljard dollar na leugens over datagebruik klanten](https://www.nu.nl/tech/6413946/meta-krijgt-boete-van-25-miljard-dollar-na-leugens-over-datagebruik-klanten.html)
 - [Meta krijgt Ierse AVG-boete van 1,2 miljard euro voor illegale dataoverdrachten](https://tweakers.net/nieuws/209944/meta-krijgt-ierse-avg-boete-van-1-komma-2-miljard-euro-voor-illegale-dataoverdrachten.html)
+- [Meta moet meer doen om gebruikers te beschermen tegen frauduleuze ads](https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html)
 - [Meta liet gebruikers Facebook en Instagram meer advertenties zien](https://tweakers.net/nieuws/247352/meta-liet-gebruikers-facebook-en-instagram-meer-advertenties-zien.html)
 - [Meta loses trial after arguing child exploitation was “inevitable” on its apps](https://arstechnica.com/tech-policy/2026/03/meta-loses-trial-after-arguing-child-exploitation-was-inevitable-on-its-apps/)
 - [Meta moet 375 miljoen dollar schadevergoeding betalen na kinderuitbuitingszaak](https://tweakers.net/nieuws/246106/meta-moet-375-miljoen-dollar-schadevergoeding-betalen-na-kinderuitbuitingszaak.html)
