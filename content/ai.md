@@ -26,6 +26,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [NoAiList.org](https://noailist.org/)
 - [On the acceptance of GenAI](https://smallsheds.garden/blog/2026/on-the-acceptance-of-genai/)
 - [Open Source AI](https://opensource.org/ai)
+- [OpenEuroLLM](https://openeurollm.eu/)
 - [Refusal to Review](https://irisvanrooijcogsci.com/2026/04/08/refusal-to-review/)
 - [Remove Windows Ai](https://github.com/zoicware/RemoveWindowsAI)
 - [Take Back Control](https://knightsofmolino.bandcamp.com/track/take-back-control)
