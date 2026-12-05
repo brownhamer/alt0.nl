@@ -140,6 +140,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [De letter A lijkt te verdwijnen uit AI](https://www.nrc.nl/nieuws/2026/03/20/de-letter-a-lijkt-te-verdwijnen-uit-ai-a4923492), in de toekomst moet je intelligentie kopen...
 - [De nietsontziende race naar kunstmatige intelligentie](https://www.youtube.com/watch?v=ucl6yBFKnBQ)
 - [De onzin die het AI-overzicht van Google presenteert...](https://nl.linkedin.com/posts/piek-knijff_de-onzin-die-het-ai-overzicht-van-google-activity-7400790703372656640-lzs3)
+- [De zinloze wapenwedloop van AI-detectors](https://jaspersprengers.eu/nl/de-zinloze-wapenwedloop-van-ai-detectors/)
 - [Deepfake-as-a-service to fuel surge in corporate fraud](https://www.scworld.com/brief/report-deepfake-as-a-service-to-fuel-surge-in-corporate-fraud)
 - [DIY AI bot farm OpenClaw is a security 'dumpster fire'](https://www.theregister.com/2026/02/03/openclaw_security_problems/)
 - [Do not expect an LLM to think](https://coderbyheart.com/do-not-expect-an-llm-to-think)
