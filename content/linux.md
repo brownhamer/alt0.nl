@@ -72,6 +72,7 @@ Deze moet ik nog eens proberen, lijken me wel handig.
 - [Logolig](https://flathub.org/en-GB/apps/io.github.nabbisen.Logolig)
 - [Metadata Cleaner](https://flathub.org/en/apps/io.gitlab.metadatacleaner.metadatacleaner) &raquo; "View and clean metadata in files".
 - [Mimick](https://flathub.org/en/apps/dev.nicx.mimick) &raquo; "Back up and browse your photos".
+- [Now Playing Card](https://extensions.gnome.org/extension/10736/now-playing-card/)
 - [Pins](https://flathub.org/en/apps/io.github.fabrialberio.pinapp) &raquo; "Create and edit app shortcuts".
 - [Raven](https://useraven.org/)
 - [Riff](https://github.com/Diegovsky/riff)
