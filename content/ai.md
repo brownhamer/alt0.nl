@@ -299,7 +299,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [The Black Box Myth: What the Industry Pretends Not to Know About AI](https://www.techpolicy.press/the-black-box-myth-what-the-industry-pretends-not-to-know-about-ai/)
 - [The Boy That Cried Mythos: Verification is Collapsing Trust in Anthropic](https://www.flyingpenguin.com/the-boy-that-cried-mythos-verification-is-collapsing-trust-in-anthropic/)
 - [The carbon and water footprints of data centers and what this could mean for artificial intelligence: Patterns](https://www.cell.com/patterns/fulltext/S2666-38992500278-8)
-- [The Dead Internet, Measured](https://www.shuffle-on.com/blog/dead-internet-1-195-machines-for-every-reader)
+- [The dead internet, measured](https://www.shuffle-on.com/blog/dead-internet-1-195-machines-for-every-reader)
 - [The Gazillion-Dollar Oops](https://no01.substack.com/p/the-gazillion-dollar-oops)
 - [The Generative AI Learning Penalty](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6868618)
 - [The glaring security risks with AI browser agents](https://techcrunch.com/2025/10/25/the-glaring-security-risks-with-ai-browser-agents/)
