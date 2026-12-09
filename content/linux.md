@@ -65,7 +65,10 @@ Naast bovengenoemde applicaties zijn er diverse andere handige programma's die i
 
 Deze moet ik nog eens proberen, lijken me wel handig.
 
+- [9 GUI Search Tools](https://itsfoss.com/linux-gui-search-tools/)
 - [Boxes](https://apps.gnome.org/Boxes/)
+- [catfish](https://docs.xfce.org/apps/catfish/start)
+- [clapgrep](https://github.com/luleyleo/clapgrep)
 - [Defuse](https://flathub.org/en/apps/io.github.shonebinu.Defuse) &raquo; "Remove image backgrounds locally".
 - [Errands](https://flathub.org/en/apps/io.github.mrvladus.List) &raquo; "Manage your tasks".
 - [Gitte](https://codeberg.org/ckruse/gitte)
@@ -76,6 +79,7 @@ Deze moet ik nog eens proberen, lijken me wel handig.
 - [Pins](https://flathub.org/en/apps/io.github.fabrialberio.pinapp) &raquo; "Create and edit app shortcuts".
 - [Raven](https://useraven.org/)
 - [Riff](https://github.com/Diegovsky/riff)
+- [Snoop](https://gitlab.gnome.org/philippun1/snoop)
 - [Sticky Notes](https://flathub.org/en/apps/com.vixalien.sticky) &raquo; "Pin notes to your desktop".
 - [Warehouse](https://flathub.org/en/apps/io.github.flattool.Warehouse) &raquo; "Manage all things Flatpak".
 - [Waydroid](https://waydro.id/) &raquo; Android in een Linux container, geen idee of ik het nodig heb, maar klinkt potentieel handig.
