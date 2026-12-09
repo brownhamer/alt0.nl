@@ -15,5 +15,6 @@ Gedistribueerde sociale media.
 - [Politici op Mastodon](https://www.politici-op-mastodon.nl/)
 - [Share to Mastodon](https://share.joinmastodon.org/)
 - [Social.overheid.nl profiles](https://social.overheid.nl/directory)
+- [Vernissage](https://vernissage.photos/home)
 - [Volt on the fediverse](https://fedidevs.com/s/MTI2/)
 - [What the heck Is Mastodon?](https://apps.apple.com/de/story/id1668483560?l=en-GB)
