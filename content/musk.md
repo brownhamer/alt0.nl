@@ -3,6 +3,16 @@
 Een goed voorbeeld van iemand die meer geld tot zijn beschikking heeft dan goed voor hem is.
 Deze meneer meent dat alle tiener ideetjes gewoon een goed idee zijn, wat de gevolgen voor anderen ook zijn.
 
+## Grok
+
+- [Pollution From Elon's Colossus 2 Data Center Is Visible From Space](https://www.pcmag.com/news/pollution-from-elons-colossus-2-data-center-is-visible-from-space)
+
+## Starlink
+
+Je weet wel die streepjes in de lucht waar je vroeger sterren kon zien.
+
+- [Iran Used Elon Musk’s Starlink to Attack American Troops. He Knew in March and Said Nothing.](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
+
 ## Tesla
 
 Een bedrijf dat een mooie 'revolutie' heeft gestart richting electrische auto's.
@@ -25,12 +35,6 @@ Alleen jammer dat de baas gaandeweg wat minder prettig is geworden en bijzondere
 - [US probes driver assistance software in 2.9 million Tesla vehicles over traffic violations](https://www.reuters.com/business/autos-transportation/us-opens-probe-into-28-million-tesla-vehicles-over-traffic-violations-when-using-2025-10-09/)
 - [Vlaamse minister liet Tesla FSD toe ondanks interne waarschuwingen](https://tweakers.net/nieuws/250032/vlaamse-minister-liet-tesla-fsd-toe-ondanks-interne-waarschuwingen.html)
 - [Why I Had to Quit Using Tesla Full Self-Driving](https://www.motortrend.com/reviews/2023-tesla-model-y-long-range-yearlong-review-full-self-driving-danger)
-
-## Starlink
-
-Je weet wel die streepjes in de lucht waar je vroeger sterren kon zien.
-
-- [Iran Used Elon Musk’s Starlink to Attack American Troops. He Knew in March and Said Nothing.](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
 
 ## X
 

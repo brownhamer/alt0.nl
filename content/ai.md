@@ -278,6 +278,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [Personal AI-agents zijn - voorlopig - een cybernachtmerrie](https://www.agconnect.nl/tech-en-toekomst/artificial-intelligence/personal-ai-agents-zijn-voorlopig-een-cybernachtmerrie)
 - [Personas in System Prompts Do Not Improve Performances of Large Language Models](https://arxiv.org/html/2311.10054v3)
 - [Politiechatbot Wout begon over antisemitisme bij vraag over Palestijnen](https://tweakers.net/nieuws/247944/politiechatbot-wout-begon-over-antisemitisme-bij-vraag-over-palestijnen.html)
+- [Pollution From Elon's Colossus 2 Data Center Is Visible From Space](https://www.pcmag.com/news/pollution-from-elons-colossus-2-data-center-is-visible-from-space)
 - [Privacyexperts bezorgd over delen van medische gegevens met ChatGPT](https://www.security.nl/posting/920272/Privacyexperts+bezorgd+over+delen+van+medische+gegevens+met+ChatGPT)
 - [Ray-Ban Meta: jouw gezicht is hun trainingsdata. En jij hebt nooit getekend.](https://mickbeer.com/artikelen/ray-ban-meta-trainingsdata/)
 - [Real signals or artificial stereotypes?](https://kucharski.substack.com/p/real-signals-or-artificial-stereotypes)
