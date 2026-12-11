@@ -203,7 +203,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [Het klimaat interesseert techbazen geen zier](https://www.nrc.nl/nieuws/2026/06/04/het-klimaat-interesseert-techbazen-geen-zier-a4929180?gift_token=4929180~1781686673~Z8S5wp0IEeKfgABQVoV_mg~rAW3VinNAflVa0W_rrME-cp0STE4eswqZd9IXj5Jt2I)
 - [Hidden Signals Can Hijack AI Voice Systems](https://spectrum.ieee.org/voice-ai-audio-attacks)
 - [Hoe Big Tech driftig datacenters bouwt en zijn schulden inventief verbergt](https://www.nrc.nl/nieuws/2026/08/14/hoe-big-tech-driftig-datacenters-bouwt-en-zijn-schulden-inventief-verbergt-a4934353?gift_token=4934353~1787332037~1K9MvB66SC2PQjGDd6MHCA~UDLrB4WQvElyP1VAh0bYHrrylafOPDndvh2qohpQebU)
-- [Hoe een anoniem netwerk van websites AI-antwoorden beïnvloedt](https://justiceforprosperity.org/nl/hoe-een-anoniem-netwerk-van-websites-ai-antwoorden-beinvloedt/)
+- [Hoe een anoniem netwerk van sites AI-antwoorden beïnvloedt](https://justiceforprosperity.org/nl/hoe-een-anoniem-netwerk-van-websites-ai-antwoorden-beinvloedt/)
 - [Hoeveel tijd verliezen we door AI te gebruiken? De ‘prutsfactor’ geeft het weer](https://www.eoswetenschap.eu/gezondheid/hoeveel-tijd-verliezen-we-door-ai-te-gebruiken-de-prutsfactor-geeft-het-weer)
 - [How malicious AI swarms can threaten democracy: The fusion of agentic AI and LLMs marks a new frontier in information warfare](https://arxiv.org/abs/2506.06299)
 - [How much electricity does AI consume?](https://hannahritchie.substack.com/p/ai-electricity-2025)
