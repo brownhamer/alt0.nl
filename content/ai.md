@@ -252,6 +252,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [Misleading text in the physical world can hijack AI-enabled robots, cybersecurity study shows](https://news.ucsc.edu/2026/01/misleading-text-can-hijack-ai-enabled-robots/)
 - [Musk negeerde waarschuwingen veiligheidsteam X over pornografisch AI-gebruik](https://tweakers.net/nieuws/244260/musk-negeerde-waarschuwingen-veiligheidsteam-x-over-pornografisch-ai-gebruik.html)
 - [Muskism is a new word to ask an AI about](https://observer.co.uk/news/science-technology/article/muskism-is-a-new-word-to-ask-an-ai-about-but-dont-expect-to-get-a-straight-answer)
+- [Nederlanders zien in WhatsApp niet-verwijderbare knop voor AI-agent Muse](https://tweakers.net/nieuws/255468/nederlanders-zien-in-whatsapp-niet-verwijderbare-knop-voor-ai-agent-muse.html)
 - [Nederlandse tuchtraad berispt advocate voor fouten door AI-gebruik](https://tweakers.net/nieuws/250506/nederlandse-tuchtraad-berispt-advocate-voor-fouten-door-ai-gebruik.html)
 - [New Study Reveals the Manipulative ‘Dark Patterns’ of AI Chatbots](https://www.404media.co/new-study-reveals-the-manipulative-dark-patterns-of-ai-chatbots/)
 - [Nextcloud stopt met bugbountyprogramma door AI-slop](https://tweakers.net/nieuws/247072/nextcloud-stopt-met-bugbountyprogramma-door-ai-slop.html)

@@ -71,6 +71,7 @@ En ja, er zijn [ALT0PAGE_alternatieven].
 - [Meta's Carbon Emissions Went Up 45% Last Year. AI Is Making It Worse](https://www.cnet.com/tech/services-and-software/meta-sustainability-report-2026-carbon-emissions-ai/)
 - [Meta’s new commercial terms will allow the scraping of news sites, legal experts say](https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites-legal-experts-say/)
 - [Moet de overheid ons redden uit de klauwen van Meta?](https://www.bnnvara.nl/joop/artikelen/moet-de-overheid-ons-redden-uit-de-klauwen-van-meta)
+- [Nederlanders zien in WhatsApp niet-verwijderbare knop voor AI-agent Muse](https://tweakers.net/nieuws/255468/nederlanders-zien-in-whatsapp-niet-verwijderbare-knop-voor-ai-agent-muse.html)
 - [Nederlandse politie waarschuwt voor nepwinkels in ads op Instagram en Facebook](https://tweakers.net/nieuws/247918/nederlandse-politie-waarschuwt-voor-nepwinkels-in-ads-op-instagram-en-facebook.html)
 - [Nepwebshops kunnen nog volop adverteren bij Meta](https://www.consumentenbond.nl/nieuws/2026/nepwebshops-kunnen-nog-volop-adverteren-bij-meta)
 - [Noorse privacywaakhond geeft Meta 88.000 euro boete per dag voor overtreden AVG](https://tweakers.net/nieuws/211816/noorse-privacywaakhond-geeft-meta-88000-euro-boete-per-dag-voor-overtreden-avg.html)
