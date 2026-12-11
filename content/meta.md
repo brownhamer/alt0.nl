@@ -63,6 +63,7 @@ En ja, er zijn [ALT0PAGE_alternatieven].
 - [Meta sued over alleged facial recognition training for smart glasses](https://www.biometricupdate.com/202609/meta-sued-over-alleged-facial-recognition-training-for-smart-glasses)
 - [Meta thrown off key global clean energy scheme over gas spree](https://www.rechargenews.com/corporate-power/exclusive-meta-thrown-off-key-global-clean-energy-scheme-over-gas-spree/2-1-2019180?zephr_sso_ott=1zCJzT)
 - [Meta users survey found 19% of young teens on Instagram report seeing unwanted nude images](https://www.reuters.com/legal/litigation/meta-survey-found-19-young-teen-instagram-users-saw-unwanted-nude-or-sexual-2026-02-23/)
+- [Meta vangt bot bij rechter over 390 miljoen euro boete om gepersonaliseerde ads](https://tweakers.net/nieuws/255434/meta-vangt-bot-bij-rechter-over-390-miljoen-euro-boete-om-gepersonaliseerde-ads.html)
 - [Meta verdient miljarden aan frauduleuze advertenties op Facebook en Instagram](https://www.rtl.nl/nieuws/buitenland/artikel/5537555/meta-verdient-miljarden-aan-frauduleuze-advertenties-op-facebook)
 - [Meta verstopte onderzoek dat wees op negatieve effecten Facebook en Instagram](https://tweakers.net/nieuws/241810/meta-verstopte-onderzoek-dat-wees-op-negatieve-effecten-facebook-en-instagram.html)
 - [Meta Wants to Scan Every Face You Walk Past](https://blog.adafruit.com/2026/02/14/meta-wants-to-scan-every-face-you-walk-past/)
