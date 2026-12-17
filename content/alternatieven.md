@@ -22,7 +22,7 @@ Hieronder wat keuzes die ik hierin al gemaakt heb.
 
 - 2FA: ~~Authy~~ &raquo; [Ente Auth](https://ente.io/auth/)
 - Agenda: ~~Google Calendar~~ &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar).
-- Bookmarks: ~~Firefox~~ &raquo; [NextCloud Bookmarks](https://github.com/nextcloud/bookmarks) met [Floccus](https://floccus.org/) en [Cloudmarks](https://codeberg.org/nephros/cloudmarks)
+- Bookmarks: ~~Firefox~~ &raquo; [NextCloud Bookmarks](https://github.com/nextcloud/bookmarks) met [Floccus](https://floccus.org/)
 - Browser: ~~Google Chrome~~ &raquo; [Firefox](https://www.firefox.com/), [Firefox Focus](https://www.firefox.com/nl/browsers/mobile/focus/) en [Atlantic Browser](https://github.com/SpecSierra/atlantic-browser).
 - Cloud opslag: ~~OneDrive~~ &raquo; [NextCloud](https://nextcloud.com/).
 - Contacten: ~~Google Contacts~~ &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts).
