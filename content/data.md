@@ -12,6 +12,7 @@ Diverse sites die inzicht geven in meerdere soorten informatie op basis van open
 - [CBS NL](https://www.cbs.nl/nl-nl)
 - [Cloudflare Radar](https://radar.cloudflare.com/)
 - [Compendium voor de Leefomgeving](https://www.clo.nl/)
+- [Corporate Violations Index](https://corporateviolations.info/en/)
 - [Data Privacy Ranking](https://gdpr-omnibus.eu/)
 - [data.gov.gr](https://data.gov.gr/en/)
 - [Datagraver](https://datagraver.com/)
