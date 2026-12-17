@@ -66,6 +66,7 @@ Van alles en nog wat online dat wel eens handig is.
 - [TilburgAns](https://www.tilburgsans.nl/)
 - [wallpapers](https://bjarneo.github.io/wallpapers/)
 - [Wandelroutes](https://www.kempen.be/wandelroutes)
+- [Wikilib](https://thewikilib.com/?lang=en#/)
 - [Xikipedia](https://xikipedia.org/)
 
 ## How to
