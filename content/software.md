@@ -31,6 +31,7 @@ Sommige worden gebruikt op mijn werk, andere zijn gewoon interessant genoeg om t
 - [Cryptomater](https://cryptomator.org/)
 - [Dove](https://codeberg.org/celenity/Dove)
 - [ExifCleaner](https://exifcleaner.com/)
+- [Faircamp](https://faircamp.org/)
 - [FairEmail](https://email.faircode.eu/) &raquo; Werkt fijn, maar gekozen om [Thunderbid](https://www.thunderbird.net/) te gebruiken net als de rest in mijn gezin om ze makkelijker te kunnen ondersteunen.
 - [Ferrite](https://github.com/OlaProeis/Ferrite)
 - [Files](https://files.community/)
