@@ -72,6 +72,7 @@ Sommige worden gebruikt op mijn werk, andere zijn gewoon interessant genoeg om t
 - [Servo Starters](https://starters.servo.org/) &raquo; Voor als je wil bijdragen aan Servo.
 - [Servo](https://servo.org/) &raquo; Actief in de gaten aan het houden als echt alternatief voor [Firefox](https://www.firefox.com/nl/).
 - [SimpleX](https://simplex.chat/)
+- [StreetComplete](https://streetcomplete.app/)
 - [Tributary](https://shikoko.github.io/tributary/)
 - [Unchecky](https://unchecky.com/)
 - [Vivaldi](https://vivaldi.com/) &raquo; Gebruikt helaas nog de chromium engine.
