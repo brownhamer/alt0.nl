@@ -14,6 +14,12 @@ Diverse (extra) nieuws gerelateerde sites, zie ook [ALT0LINK_alt0].
 - [Rijksoverheid.nl](https://www.rijksoverheid.nl/actueel/nieuws)
 - [Wetenschap in Beeld](https://wibnet.nl/)
 
+## Media Bias
+
+- [AllSides](https://www.allsides.com/media-bias)
+- [Media Bias Chart](https://adfontesmedia.com/static-mbc/)
+- [Media Bias Detector](https://mediabiasdetector.seas.upenn.edu/)
+
 ## Fact Check
 
 Diverse sites die zich bezighouden met controleren van feiten.
