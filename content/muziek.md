@@ -49,6 +49,7 @@ Simpel lijstje met [Good Albums](https://open.spotify.com/playlist/2Ssgsvy9VKaQ1
 * *2014-04-25* - **In Het Midden Van Alles** - Bløf
 * *2018-01-12* - **What Happens Next** - Joe Satriani
 * *2019-02-02* - **Stadaarnietzodoeiets** - Fokko
+* *2019-02-26* - **The Journey Through Life** - Bigg-F Project
 * *2020-04-10* - **Shapeshifting** - Joe Satriani
 
 ## Good Songs
