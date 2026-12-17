@@ -67,6 +67,14 @@ Zie ook de lijst met alternatieve [ALT0PAGE_software].
 - [Volla](https://volla.online/en/index.php) &raquo; Duits, niet alleen telefoons maar ook [tablets](https://volla.online/de/shop/volla-tablet/), zelfs met Linux.
 - [zeitkapsl](https://zeitkapsl.eu/en/) &raquo; Bij voorkeur heb ik mijn foto's lokaal staan, vooralsnog gekozen voor [Nextcloud](https://nextcloud.com/) via [oCloud](https://ocloud.de/).
 
+## Todo.txt
+
+[Todo.txt](http://todotxt.org/), super handig, gewoon in een tekst bestand.
+Alleen is de support op de verschillende platformen nogal wisselend.
+
+- Android, F-Droid [ntodotxt](https://github.com/tmaegel/ntodotxt), helaas een managed device waar ik alleen apps uit de Play Store op kan zetten.
+- Linux [Sleek](https://flathub.org/en/apps/com.github.ransome1.sleek)
+
 ## Lijsten
 
 Overzichten en lijsten van Big Tech alternatieven.
