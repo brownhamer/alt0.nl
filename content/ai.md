@@ -314,6 +314,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [The irony of this is that Perplexity is posting this one](https://mastodon.social/@nixCraft/115387473218466349)
 - [The new face of fraud: Deepfakes and Impersonation Fraud Risk Guide](https://cee.pwc.com/pdf-nf/Deepfakes_and_Impersonation_Fraud_Combating.pdf)
 - [The Trillion-Dollar Oops](https://no01.substack.com/p/the-trillion-dollar-oops)
+- [The unaffordable true cost of 1 million AI data centers in space](https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/)
 - [The World's Data Centers Are Getting Harder to Decarbonize](https://oilprice.com/Energy/Energy-General/The-Worlds-Data-Centers-Are-Getting-Harder-to-Decarbonize.html)
 - [This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/)
 - [Tidal wave of Pfas being launched to satisfy AI industry, campaigners warn](https://www.theguardian.com/environment/2026/sep/14/pfas-firms-tidal-wave-forever-chemicals-ai-industry-demand-datacentres)

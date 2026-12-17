@@ -12,6 +12,7 @@ Deze meneer meent dat alle tiener ideetjes gewoon een goed idee zijn, wat de gev
 Je weet wel die streepjes in de lucht waar je vroeger sterren kon zien.
 
 - [Iran Used Elon Musk’s Starlink to Attack American Troops. He Knew in March and Said Nothing.](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)
+- [The unaffordable true cost of 1 million AI data centers in space](https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/)
 
 ## Tesla
 
