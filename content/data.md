@@ -62,5 +62,6 @@ Diverse sites die inzicht geven in meerdere soorten informatie op basis van open
 ## Zo zit het
 
 - [Kunnen vrouwen multitasken?](https://www.bnnvara.nl/joop/artikelen/factcheck-kunnen-vrouwen-multitasken)
+- [ODF | Forum Standaardisatie](https://www.forumstandaardisatie.nl/open-standaarden/odf)
 - [Traffic Speed Versus Roadway Capacity](https://www.vtpi.org/tsrc.pdf)
 - [Weak Gun Laws Are Driving Increases in Violent Crime](https://www.americanprogress.org/article/fact-sheet-weak-gun-laws-are-driving-increases-in-violent-crime/)
