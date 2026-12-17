@@ -41,6 +41,7 @@ Simpel lijstje met [Good Albums](https://open.spotify.com/playlist/2Ssgsvy9VKaQ1
 * *1997-02-18* - **Secret Samadhi** - Live
 * *1999-03-22* - **Post Orgasmic Chill** - Skunk Anansie
 * *2004-08-10* - **One Day Remains** - Alter Bridge
+* *2005-01-01* - **Have A Nice Day** - Bon Jovi
 * *2005-09-05* - **Ambush On All Sides** - Tenpenny Joke
 * *2010-04-30* - **Mijn Meisje Vindt Me Leuk Zoals Ik Ben** - Want Want
 * *2010-05-14* - **Pandemonium** - Pretty Maids
