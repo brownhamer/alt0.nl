@@ -98,6 +98,7 @@ Overzichten en lijsten van Big Tech alternatieven.
 - [EuroStack](https://euro-stack.com/)
 - [eurotechguide](https://eurotechguide.com/)
 - [Fossify](https://www.fossify.org/)
+- [Gids om te ontsnappen aan big tech](https://apache.be/gids-weg-big-tech)
 - [Lokjo - Alternative phone OS](https://www.lokjo.com/eu/oscheck.php)
 - [Go European](https://www.goeuropean.org/)
 - [Made in Canada Directory](https://madeincanadadirectory.ca/)
