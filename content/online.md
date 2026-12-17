@@ -59,6 +59,7 @@ Van alles en nog wat online dat wel eens handig is.
 - [Partij voor de Dieren](https://www.partijvoordedieren.nl/)
 - [Phosphor Icons](https://phosphoricons.com/)
 - [PikaPods](https://www.pikapods.com/)
+- [Planet Peanut Icons](https://planetpeanut.studio/icons)
 - [Prikkert](https://prikkert.nl/)
 - [Puter](https://github.com/HeyPuter/puter)
 - [Snelle.Tools](https://snelle.tools)
