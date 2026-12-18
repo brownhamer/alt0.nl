@@ -25,6 +25,7 @@ Diverse handige programma's die ik op Windows gebruik, zolang ik nog niet helema
 Allerlie programma's die ik (persoonlijk) niet direct gebruik.
 Sommige worden gebruikt op mijn werk, andere zijn gewoon interessant genoeg om te volgen.
 
+- [Air](https://air.ms/)
 - [Bazel](https://bazel.build/)
 - [BuildBuddy](https://www.buildbuddy.io/)
 - [clang](https://clang.llvm.org/)
