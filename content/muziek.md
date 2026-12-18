@@ -7,6 +7,7 @@ Uiteraard [ALT0LINK_bob], maar er is meer.
 Sites met hulpmiddelen om beter (gitaar) muziek te maken.
 
 - [7 String Guitar](https://chord.rocks/7-string-guitar/)
+- [BandBinder](https://bandbinder.com/)
 - [FindMyGuitar](https://findmyguitar.com/)
 - [GuitarTube](https://guitartube.org/)
 - [Muzikantenbank.NET](https://www.muzikantenbank.net)
