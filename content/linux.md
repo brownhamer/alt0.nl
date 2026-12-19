@@ -12,7 +12,7 @@ Na [CachyOS](https://cachyos.org/), [EndeavourOS](https://endeavouros.com/), [el
 - Cloud opslag &raquo; [NextCloud](https://nextcloud.com) &raquo; [beschikbaar](https://nextcloud.com/install/#desktop-files) op Linux.
 - Contacten &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts) &raquo; [GNOME Contacts](https://apps.gnome.org/Contacts/) op Linux.
 - IDE &raquo; [VS Codium](https://vscodium.com) &raquo; [beschikbaar](https://vscodium.com/#install) op Linux.
-- Git GUI &raquo; [GitHub Desktop](https://github.com/apps/desktop) &raquo; [via AUR](https://aur.archlinux.org/packages/github-desktop) op Linux.
+- Git GUI &raquo; [Gitte](https://codeberg.org/ckruse/gitte) &raquo; [beschikbaar](https://flathub.org/en/apps/de.wwwtech.gitte) op Linux.
 - Mail &raquo; [Thunderbird](https://www.thunderbird.net) &raquo; [beschikbaar](https://www.thunderbird.net/en-US/thunderbird/all/) op Linux.
 - Messenger &raquo; [Signal](https://signal.org) en [Matrix](https://matrix.org/) &raquo; [beschikbaar](https://signal.org/download/linux/) en [beschikbaar](https://element.io/en) op Linux.
 - Notities &raquo; [Nextcloud notes](https://apps.nextcloud.com/apps/notes) &raquo; [Iotas](https://apps.gnome.org/Iotas/) op Linux of [hibi](https://www.hibi.garden/) wat ik op Windows gebruik (vooralsnog).
@@ -60,6 +60,7 @@ Naast bovengenoemde applicaties zijn er diverse andere handige programma's die i
 - [MailViewer](https://github.com/alescdb/mailviewer) &raquo; Omdat ik de meeste mail als losse ".eml" bestanden bewaar.
 - [Shotwell](https://shotwell-project.org/) &raquo; Foto's beheren, voor zover ik dat doe.
 - [Spider](https://github.com/Zaedus/spider) &raquo; Site als apps aanmaken, best handig.
+- [Warehouse](https://flathub.org/en/apps/io.github.flattool.Warehouse) &raquo; "Manage all things Flatpak".
 
 ## Proberen
 
@@ -71,7 +72,6 @@ Deze moet ik nog eens proberen, lijken me wel handig.
 - [clapgrep](https://github.com/luleyleo/clapgrep)
 - [Defuse](https://flathub.org/en/apps/io.github.shonebinu.Defuse) &raquo; "Remove image backgrounds locally".
 - [Errands](https://flathub.org/en/apps/io.github.mrvladus.List) &raquo; "Manage your tasks".
-- [Gitte](https://codeberg.org/ckruse/gitte)
 - [Logolig](https://flathub.org/en-GB/apps/io.github.nabbisen.Logolig)
 - [Metadata Cleaner](https://flathub.org/en/apps/io.gitlab.metadatacleaner.metadatacleaner) &raquo; "View and clean metadata in files".
 - [Mimick](https://flathub.org/en/apps/dev.nicx.mimick) &raquo; "Back up and browse your photos".
@@ -82,7 +82,6 @@ Deze moet ik nog eens proberen, lijken me wel handig.
 - [Snoop](https://gitlab.gnome.org/philippun1/snoop)
 - [Stamp](https://www.tabos.org/projects/stamp/)
 - [Sticky Notes](https://flathub.org/en/apps/com.vixalien.sticky) &raquo; "Pin notes to your desktop".
-- [Warehouse](https://flathub.org/en/apps/io.github.flattool.Warehouse) &raquo; "Manage all things Flatpak".
 - [Waydroid](https://waydro.id/) &raquo; Android in een Linux container, geen idee of ik het nodig heb, maar klinkt potentieel handig.
 - [Wike](https://hugolabe.github.io/Wike/) &raquo; Lokale [Wikipedia](https://nl.wikipedia.org/wiki/Hoofdpagina), met [GNOME Shell](https://en.wikipedia.org/wiki/GNOME_Shell) zoek integratie. Nog niet aan toe gekomen, maar dat gaan we zeker gebruiken.
 - [Wildcard](https://flathub.org/en/apps/net.ffkkinos.Wildcard) &raquo; "Test your regular expressions".
