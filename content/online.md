@@ -51,6 +51,7 @@ Van alles en nog wat online dat wel eens handig is.
 - [Is it really foss?](https://isitreallyfoss.com/)
 - [Kennisdomein](https://www.kennisdomein.nl/)
 - [LibreSpeed](https://librespeed.org/)
+- [LibreTranslate](https://libretranslate.com/)
 - [Localpedia](https://edjefferson.com/localpedia/)
 - [Museum of Lost Sounds](https://bigsoundbank.com/museumofsounds/)
 - [NEMO Kennislink](https://www.nemokennislink.nl/)
