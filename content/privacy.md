@@ -63,6 +63,7 @@ Maar goed, sommige van deze werken toch wel prima.
 - [O&O ShutUp10++](https://www.oo-software.com/en/shutup10)
 - [Password Security info](https://passwordsecurity.info/)
 - [Privacy Guides](https://www.privacyguides.org/)
+- [Privacy Reset](https://privacyreset.eu/)
 - [Privacy Tools](https://privacytools.io/)
 - [Privacy voor een beginner](https://privacy.vooreenbeginner.nl/)
 - [PrivacyPack](https://privacypack.org/)
