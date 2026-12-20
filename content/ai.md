@@ -29,6 +29,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [OpenEuroLLM](https://openeurollm.eu/)
 - [Refusal to Review](https://irisvanrooijcogsci.com/2026/04/08/refusal-to-review/)
 - [Remove Windows Ai](https://github.com/zoicware/RemoveWindowsAI)
+- [slopscore](https://slopscore.ava.pet/)
 - [Take Back Control](https://knightsofmolino.bandcamp.com/track/take-back-control)
 - [uBlock Origin's EasyList](https://toot.lgbt/@ellesaurus/117017590630555678)
 
