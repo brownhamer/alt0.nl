@@ -113,6 +113,7 @@ Overzichten en lijsten van Big Tech alternatieven.
 - [Open Source Alternatives](https://www.opensourcealternative.to/)
 - [Open Source Software Library](https://www.linuxassociation.ca/library.php)
 - [Opt out of global surveillance](https://prism-break.org/en/)
+- [Rebel Tech Alliance](https://www.rebeltechalliance.org/stopusingbigtech.html)
 - [Self-Hosted Software](https://selfh.st/apps/)
 - [Switch-to.eu](https://www.switch-to.eu/en)
 - [switching.software](https://switching.software/)
