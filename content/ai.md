@@ -19,6 +19,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [How to disable Gemini on Android, Gmail, Chrome, Photos, and Google apps. Opt out of AI tracking now!](https://tuta.com/blog/how-to-disable-gemini-on-android)
 - [How to disable or avoid intrusive AI](https://www.librarian.net/notoai/)
 - [Huge AI blocklist](https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt)
+- [Iocane](https://iocaine.madhouse-project.org/)
 - [Is AI Profitable Yet?](https://isaiprofitable.com/)
 - [Loes](https://loes.ai/#how)
 - [Maintaining the love for coding in the time of AI](https://blog.nlnetlabs.nl/maintaining-the-love-for-coding-in-the-time-of-ai/)
