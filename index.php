@@ -74,7 +74,7 @@ startHtmlPage($PATH_TO_ROOT, $alt0links['alt0']['text'], $tagpage);
     </div>
     <div id="sites">
         <h3>Wij</h3><br /><br />
-        <?php echo textLink('alt0'); ?> &raquo; Hendrik
+        <?php echo textLink('hndrk'); ?> &raquo; hndrk
         &middot; <?php echo textLink('bob'); ?> &raquo; Band
         &middot; <?php echo textLink('dgt'); ?> &raquo; Rik &amp; Tim
         &middot; <?php echo textLink('nieklin'); ?> &raquo; Sandra

@@ -55,6 +55,10 @@ $alt0links = [
         'url'  => 'http://github.com/brownhamer',
         'text' => 'GitHub',
     ],
+    'hndrk' => [
+        'url'  => 'https://hndrk.be/',
+        'text' => 'hndrk.be',
+    ],
     'mastodon' => [
         'url'  => 'https://mastodon.nl/@brownhamer',
         'text' => 'Mastodon',
