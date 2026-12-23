@@ -48,6 +48,7 @@ Van alles en nog wat online dat wel eens handig is.
 - [Galgo Project](https://galgoproject.nl/)
 - [Iconify](https://icon-sets.iconify.design/)
 - [Iconmonstr](https://iconmonstr.com/)
+- [Internet.nl](https://internet.nl)
 - [Is it really foss?](https://isitreallyfoss.com/)
 - [Kennisdomein](https://www.kennisdomein.nl/)
 - [LibreSpeed](https://librespeed.org/)
