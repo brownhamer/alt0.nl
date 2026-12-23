@@ -37,6 +37,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 ## Uitdagingen
 
 - ['Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology](https://abcnews.com/GMA/News/rogue-ai-agent-haywire-tech-company-ceo-bullish/story?id=132473181)
+- [7 AI-mythes doorprikt: "We verwarren enorme rekenkracht met intelligentie”](https://apache.be/2026/12/22/7-ai-mythes-doorprikt-we-verwarren-enorme-rekenkracht-met-intelligentie?cdlnk=UkpWMkpxQjBnZG8wQ01BcjhiQmx4enNBOWkwdkFZVUJpYnp4Mm01aUVFYkZGSEdFUUpSTDQxSFpBTFh1U1pqS3dFaHR3TkVmcS9mV0F4d2c0U1RTeUlFK3F6MUI3OFJrMXc9PTo6MTQ3MTFkMTNiZDg0YWUzNDIwNWJjMDllZmU0N2NhNGY%3D)
 - [A Comprehensive Benchmark for Large Language Model Factuality](https://storage.googleapis.com/deepmind-media/FACTS/FACTS_benchmark_suite_paper.pdf)
 - [A small number of samples can poison LLMs of any size](https://www.anthropic.com/research/small-samples-poison)
 - [A Stenographer Submitted AI-Generated Errors in Official Court Transcript, Judge Says](https://www.404media.co/judge-caught-court-reporter-using-ai-transcript-errors/)
@@ -241,6 +242,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [LLMs Data-Control Path Insecurity](https://www.schneier.com/essays/archives/2024/05/llms-data-control-path-insecurity.html)
 - [Major AI conference flooded with peer reviews written fully by AI](https://www.nature.com/articles/d41586-025-03506-6)
 - [Majority of CEOs report zero payoff from AI splurge](https://www.theregister.com/2026/01/20/pwc_ai_ceo_survey/)
+- [Manufacturing Independence in AI Evaluation](https://joebakcoleman.com/blog/2026-11-28-manufacturing-independence-in-ai-evaluation/)
 - [Marked Pedagogies: Examining Linguistic Biases in Personalized Automated Writing Feedback](https://arxiv.org/pdf/2603.12471)
 - [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
 - [Met AI kan de macht bij een kleine groep terechtkomen](https://www.eoswetenschap.eu/technologie/met-ai-kan-de-macht-bij-een-kleine-groep-terechtkomen)
@@ -299,6 +301,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [Scottish data centres powering AI already using enough water to fill 27 million bottles a year](https://www.bbc.com/news/articles/c77zxx43x4vo)
 - [Shit](https://ibestuur.nl/data-en-ai/ethiek/shit)
 - [Shopify CEO says employees' 'slop grenades' are making more work for everyone else](https://fortune.com/2026/09/17/shopify-tobias-lutke-ai-slop-grenades/)
+- [Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'](https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27)
 - [Software Developers Say AI Is Rotting Their Brains](https://www.404media.co/software-developers-say-ai-is-rotting-their-brains/)
 - [Software Giant SAP Stops Most Travel and Hiring Because of AI’s Soaring Cost](https://www.404media.co/software-giant-sap-stops-most-travel-and-hiring-because-of-ais-soaring-cost/)
 - [SQLite Critical CVEs or LLM Slop?](https://research.jfrog.com/post/sqlite-critical-cves-or-llm-slops/)
