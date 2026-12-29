@@ -10,6 +10,7 @@ Zie verder ook [ALT0PAGE_alternatieven] voor wat ik wel gebruik (of overweeg).
 - [F-Droid](https://f-droid.org/)
 - [Flathub](https://flathub.org/)
 - [Fossdroid](https://fossdroid.com/)
+- [Hortula](https://hortula.eu/apps/)
 - [Softpedia](https://linux.softpedia.com/)
 
 ## Windows
