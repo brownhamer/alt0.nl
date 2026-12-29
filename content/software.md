@@ -12,6 +12,7 @@ Zie verder ook [ALT0PAGE_alternatieven] voor wat ik wel gebruik (of overweeg).
 - [Fossdroid](https://fossdroid.com/)
 - [Hortula](https://hortula.eu/apps/)
 - [Softpedia](https://linux.softpedia.com/)
+- [The RSS Universe](https://toolbox.rss.here.now/)
 
 ## Windows
 
