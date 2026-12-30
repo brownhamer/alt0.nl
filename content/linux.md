@@ -18,7 +18,7 @@ Na [CachyOS](https://cachyos.org/), [EndeavourOS](https://endeavouros.com/), [el
 - Notities &raquo; [Nextcloud notes](https://apps.nextcloud.com/apps/notes) &raquo; [Iotas](https://apps.gnome.org/Iotas/) op Linux of [hibi](https://www.hibi.garden/) wat ik op Windows gebruik (vooralsnog).
 - Office &raquo; [LibreOffice](https://www.libreoffice.org/) &raquo; [beschikbaar](https://www.libreoffice.org/download/download-libreoffice/) op Linux.
 - Social &raquo; [Mastodon](https://mastodon.nl) &raquo; [Tuba](https://github.com/GeopJr/Tuba) op Linux.
-- Todo &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; via [CalDAV](https://en.wikipedia.org/wiki/CalDAV) en [Planify](https://useplanify.com/).
+- Todo &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; [Planify](https://useplanify.com/) op Linux.
 - Wachtwoorden &raquo; [1Password](https://1password.com) &raquo; [beschikbaar](https://1password.com/downloads/linux) op Linux.
 
 
