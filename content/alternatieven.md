@@ -35,7 +35,7 @@ Hieronder wat keuzes die ik hierin al gemaakt heb.
 - Office: ~~Microsoft Office 365~~ &raquo; [LibreOffice](https://www.libreoffice.org/) en [Nextcloud Office](https://nextcloud.com/office/).
 - Pasjes: ~~Google Waller~~ &raquo; [Catima](https://catima.app/).
 - Social: ~~Twitter~~ &raquo; [Mastodon](https://mastodon.nl/).
-- Todo: ~~Microsoft To Do~~ &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) via [https://en.wikipedia.org/wiki/CalDAV](CalDAV).
+- Todo: ~~Microsoft To Do~~ &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) via [CalDAV](https://en.wikipedia.org/wiki/CalDAV).
 - Vertalen: ~~Google Translate~~ &raquo; [DeepL](https://www.deepl.com/en/translator).
 - Wachtwoorden: ~~Lastpass~~ &raquo; [1Password](https://1password.com/).
 - Zoeken: ~~Google~~ &raquo; [DuckDuckGo](https://noai.duckduckgo.com/).
