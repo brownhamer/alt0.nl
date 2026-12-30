@@ -16,7 +16,7 @@ Maar dat wil niet zeggen dat er geen prima open alternatieven zijn op Android vo
 - Navigatie &raquo; [HERE WeGo](https://wego.here.com/) en [CoMaps](https://www.comaps.app/).
 - Notities &raquo; [Nextcloud notes](https://apps.nextcloud.com/apps/notes).
 - Social &raquo; [Mastodon](https://mastodon.nl) &raquo; [Moshidon](https://lucasggamerm.github.io/moshidon/).
-- Todo &raquo; [Super Productivity](https://super-productivity.com).
+- Todo &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; via [CalDAV](https://en.wikipedia.org/wiki/CalDAV) en [Agendula](https://hortula.eu/apps/agendula/).
 - Verjaardagen &raquo; [Contacts' Brithdays](https://play.google.com/store/apps/details?id=org.xjiop.contactsbirthdays).
 - Wachtwoorden &raquo; [1Password](https://1password.com).
 - Weer &raquo; [KMI Weather](https://play.google.com/store/apps/details?id=be.irm.kmi.meteo&hl=en).
