@@ -7,7 +7,7 @@ Na [CachyOS](https://cachyos.org/), [EndeavourOS](https://endeavouros.com/), [el
 
 - 2FA &raquo; [Ente Auth](https://ente.io/auth/) &raquo; [beschikbaar](https://github.com/ente/ente/releases?q=prerelease%3Afalse+tag%3Aauth-v4) op Linux.
 - Agenda &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; [GNOME Calendar](https://apps.gnome.org/Calendar/) op Linux.
-- Bookmarks: &raquo; [NextCloud Bookmarks](https://github.com/nextcloud/bookmarks) met [Floccus](https://floccus.org/)
+- Bookmarks: Firefox.
 - Browser &raquo; [Firefox](https://www.firefox.com/) &raquo; [beschikbaar](https://www.firefox.com/en-US/browsers/desktop/linux/) op Linux
 - Cloud opslag &raquo; [NextCloud](https://nextcloud.com) &raquo; [beschikbaar](https://nextcloud.com/install/#desktop-files) op Linux.
 - Contacten &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts) &raquo; [GNOME Contacts](https://apps.gnome.org/Contacts/) op Linux.

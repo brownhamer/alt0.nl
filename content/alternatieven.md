@@ -22,7 +22,7 @@ Hieronder wat keuzes die ik hierin al gemaakt heb.
 
 - 2FA: ~~Authy~~ &raquo; [Ente Auth](https://ente.io/auth/)
 - Agenda: ~~Google Calendar~~ &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar).
-- Bookmarks: ~~Firefox~~ &raquo; [NextCloud Bookmarks](https://github.com/nextcloud/bookmarks) met [Floccus](https://floccus.org/)
+- Bookmarks: Firefox.
 - Browser: ~~Google Chrome~~ &raquo; [Firefox](https://www.firefox.com/) en [Firefox Focus](https://www.firefox.com/nl/browsers/mobile/focus/).
 - Cloud opslag: ~~OneDrive~~ &raquo; [NextCloud](https://nextcloud.com/).
 - Contacten: ~~Google Contacts~~ &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts).
@@ -54,6 +54,7 @@ Zie ook de lijst met alternatieve [ALT0PAGE_software].
 - [Denial Mobile](https://denialwm.org/mobile) &raquo; Na mijn [ALT0PAGE_jolla] avontuur is gebleken dat ik hier niet voldoende tijd in kan, of wil, steken.
 - [Ente Photos](https://ente.io/) &raquo; Bij voorkeur heb ik mijn foto's lokaal staan, vooralsnog gekozen voor [Nextcloud](https://nextcloud.com/) via [oCloud](https://ocloud.de/).
 - [Fairphone](https://www.fairphone.com/nl) &raquo; Nederlands, maar nog wel [Android](https://www.android.com/) gebaseerd, ook als je de [/e/OS](https://e.foundation/e-os/) variant kiest.
+- [Floccus](https://floccus.org/) &raquo; Tijdje gebruikt, maar synchronisatie gaat niet altijd vlekkeloos.
 - [Commodore Flip-phone](https://commodore.net/callback/) &raquo; Alleen al voor de spelletjes, maar goed dat kan ook met [C64.emu](https://c64emu.com/) voor met name [Morpheus](https://www.c64.com/games/154).
 - [Floorp](https://floorp.app/) &raquo; Voorlopig blijf ik nog redelijk trouw aan [Firefox](https://www.firefox.com/nl/), ben eigenlijk vooral aan het wachten op [Servo](https://servo.org/).
 - [GrapheneOS](https://grapheneos.org/) &raquo; Beter dan [Android](https://www.android.com/), maar toch.
