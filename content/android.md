@@ -8,7 +8,7 @@ Maar dat wil niet zeggen dat er geen prima open alternatieven zijn op Android vo
 
 - Agenda: &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; via [CalDAV](https://en.wikipedia.org/wiki/CalDAV) plus [DAVx5](https://www.davx5.com/) en [Calendula](https://jeanlucmakiola.de/work/calendula/).
 - Browser &raquo; [Firefox Focus](https://www.firefox.com/nl/browsers/mobile/focus/).
-- Contacten: &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts) &raquo; via [CardDAV](https://en.wikipedia.org/wiki/CardDAV) plus [DAVx5](https://www.davx5.com/) voor [Fossify Contacts](https://github.com/FossifyOrg/Contacts).
+- Contacten: &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts) &raquo; via [CardDAV](https://en.wikipedia.org/wiki/CardDAV) plus [DAVx5](https://www.davx5.com/) voor [Amicula](https://hortula.eu/apps/amicula/).
 - Keyboard &raquo; [FUTO Keyboard](https://keyboard.futo.org/).
 - Launcher &raquo; [Murine Launcher](https://www.murinelauncher.app/).
 - Mail &raquo; [Thunderbird](https://www.thunderbird.net).
@@ -26,7 +26,7 @@ Maar dat wil niet zeggen dat er geen prima open alternatieven zijn op Android vo
 Nog meer alernatieven die ik gebruik.
 
 - [Calculator](https://github.com/FossifyOrg/Calculator) by Fossify &raquo; Als hoofdrekenen te veel gevraagd is.
-- [Clock](https://github.com/FossifyOrg/Clock) by Fossify &raquo; Mijn wekker.
+- [Clockula](https://hortula.eu/apps/clockula/) by [Hortula](https://hortula.eu/) &raquo; Mijn wekker.
 - [Compass](https://github.com/Kr0oked/Compass) &raquo; De naam zegt het al, simpelweg een kompas.
 - [Easy Voice Recorder](https://www.digipom.com/) &raquo; Als ik vlug even een deuntje op wil nemen.
 - [FairScan](https://fairscan.org/)
