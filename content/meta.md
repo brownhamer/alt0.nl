@@ -99,5 +99,6 @@ En ja, er zijn [ALT0PAGE_alternatieven].
 - [We geloofden dat Facebook democratie ging brengen. Iedereen was naïef.](https://www.thefirewall.eu/artikelen/we-geloofden-dat-facebook-democratie-ging-brengen-iedereen-was-na%C3%AFef)
 - [WhatsApp blokkeert Nederlandse sekswerkers en hulpverleners](https://pointer.kro-ncrv.nl/whatsapp-blokkeert-nederlandse-sekswerkers-en-hulpverleners)
 - [WhatsApp Hid Instructions in Help Pages Telling Its AI Chatbot Not to Recommend Privacy Regulators](https://thehackernews.com/2026/10/whatsapp-hid-instructions-in-help-pages.html?m=1)
+- [WhatsApp's Metadata Collection Undermines End-To-End Encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 - [WhatsApp-bèta verplaatst Status-posts (en daarmee reclames) naar Chats-tabblad](https://tweakers.net/nieuws/246658/whatsapp-beta-verplaatst-status-posts-en-daarmee-reclames-naar-chats-tabblad.html)
 - [Woede opwekken is winstgevend op Facebook: hoe een Gronings stel geld verdient met ragebaits](https://www.trouw.nl/tijdgeest/woede-opwekken-is-winstgevend-op-facebook-hoe-een-gronings-stel-geld-verdient-met-ragebaits~b0d29230/)
