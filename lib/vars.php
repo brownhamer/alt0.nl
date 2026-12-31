@@ -43,6 +43,10 @@ $alt0links = [
         'url'  => 'https://bunchofbunk.nl/',
         'text' => 'BunchOfBunk.nl',
     ],
+    'codeberg' => [
+        'url'  => 'https://codeberg.org/brownhamer',
+        'text' => 'Codeberg',
+    ],
     'dgt' => [
         'url'  => 'https://degoedetweeling.net/',
         'text' => 'deGoedeTweeling.net',

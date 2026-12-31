@@ -69,6 +69,7 @@ startHtmlPage($PATH_TO_ROOT, $alt0links['alt0']['text'], $tagpage);
         <h3>Ik</h3><br /><br />
         <?php echo textLink('asml'); ?> &raquo; Werk
         &middot; <?php echo textLink('github'); ?> &raquo; Sites
+        &middot; <?php echo textLink('codeberg'); ?>
         &middot; <?php echo textLink('mastodon'); ?> &raquo; Social
         &middot; <?php echo textLink('mail'); ?> &raquo; Contact
     </div>
