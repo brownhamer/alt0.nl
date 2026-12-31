@@ -12,6 +12,7 @@ Diverse (extra) nieuws gerelateerde sites, zie ook [ALT0LINK_alt0].
 - [Rechtspraak](https://www.rechtspraak.nl/Nieuwsoverzicht)
 - [Reporters Online](https://reportersonline.nl/)
 - [Rijksoverheid.nl](https://www.rijksoverheid.nl/actueel/nieuws)
+- [The Nerd Reich](https://www.thenerdreich.com/)
 - [Wetenschap in Beeld](https://wibnet.nl/)
 
 ## Media Bias
