@@ -356,6 +356,7 @@ Echter de diverse LLM gebaseerde initiatieven die vanuit Big Tech gepusht worden
 - [Waarom je telefoonnummers voor klantenservice in AI-antwoorden niet mag vertrouwen](https://www.bright.nl/nieuws/1720538/waarom-je-telefoonnummers-voor-klantenservice-in-ai-antwoorden-niet-mag-vertrouwen.html)
 - [Wat ChatGPT voor jou bedenkt, bedenkt die voor iedereen](https://scientias.nl/wat-chatgpt-voor-jou-bedenkt-bedenkt-die-voor-iedereen/)
 - [We kiezer er zelf voor om ons afhankelijk van AI te maken](https://www.sampol.be/2026/11/we-kiezer-er-zelf-voor-om-ons-afhankelijk-van-ai-te-maken)
+- [Wat moet je écht weten over AI? Hoe chatbots ons voor de gek houden](https://www.uu.nl/achtergrond/wat-moet-je-echt-weten-over-ai-hoe-chatbots-ons-voor-de-gek-houden)
 - [We moeten kwetsbare jongeren beschermen tegen AI-chatbots](https://www.eoswetenschap.eu/psyche-brein/we-moeten-kwetsbare-jongeren-beschermen-tegen-ai-chatbots)
 - [We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility](https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/)
 - [We Will Not Be Divided](https://notdivided.org/)
