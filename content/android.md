@@ -3,7 +3,7 @@
 Graag was ik overgestapt op [ALT0PAGE_jolla], maar daar ben ik voorlopig niet aan toe.
 Daarnaast mijn tablet draait ook op Android.
 Maar dat wil niet zeggen dat er geen prima open alternatieven zijn op Android voor de grote jongens.
-Het zou wel fijn zijn als we weer controle krijgen over [onze telefoons](https://www.ownyourphone.org/).
+Het zou wel fijn zijn als we weer controle krijgen over [onze telefoons](https://www.ownyourphone.org/), en over [Android](https://keepandroidopen.org/).
 
 ## Opgelost
 
