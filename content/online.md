@@ -46,6 +46,7 @@ Van alles en nog wat online dat wel eens handig is.
 - [Firefox Profilemaker](https://ffprofile.com/)
 - [Fossify](https://www.fossify.org/)
 - [Galgo Project](https://galgoproject.nl/)
+- [Handplaats](https://handplaats.nl/)
 - [Iconify](https://icon-sets.iconify.design/)
 - [Iconmonstr](https://iconmonstr.com/)
 - [Internet.nl](https://internet.nl)
