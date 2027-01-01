@@ -27,7 +27,6 @@ Hieronder wat keuzes die ik hierin al gemaakt heb.
 - Cloud opslag: ~~OneDrive~~ &raquo; [NextCloud](https://nextcloud.com/).
 - Contacten: ~~Google Contacts~~ &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts).
 - IDE: ~~Visual Studio Code~~ &raquo; [VS Codium](https://vscodium.com/).
-- Keyboard ~~Gboard~~ &raquo; [FUTO Keyboard](https://keyboard.futo.org/) op Android.
 - Mail: ~~Gmail~~ &raquo; IMAP met [Thunderbird](https://www.thunderbird.net/).
 - Messenger: ~~WhatsApp~~ &raquo; [Signal](https://signal.org/) en [Matrix](https://matrix.org/).
 - Navigatie: ~~Google Maps~~ &raquo; [Pure Maps](https://github.com/rinigus/pure-maps), [HERE WeGo](https://wego.here.com/) en [CoMaps](https://www.comaps.app/).

@@ -10,7 +10,7 @@ Het zou wel fijn zijn als we weer controle krijgen over [onze telefoons](https:/
 - Agenda: &raquo; [NextCloud Calendar](https://apps.nextcloud.com/apps/calendar) &raquo; via [CalDAV](https://en.wikipedia.org/wiki/CalDAV) plus [DAVx5](https://www.davx5.com/) en [Calendula](https://jeanlucmakiola.de/work/calendula/).
 - Browser &raquo; [Firefox Focus](https://www.firefox.com/nl/browsers/mobile/focus/).
 - Contacten: &raquo; [NextCloud Contacts](https://github.com/nextcloud/contacts) &raquo; via [CardDAV](https://en.wikipedia.org/wiki/CardDAV) plus [DAVx5](https://www.davx5.com/) voor [Amicula](https://hortula.eu/apps/amicula/).
-- Keyboard &raquo; [FUTO Keyboard](https://keyboard.futo.org/).
+- Keyboard &raquo; [FUTO Keyboard](https://keyboard.futo.org/), maar daar moeten we dus ook weer vanaf [helaas](https://drewdevault.com/blog/Whats-up-with-FUTO/).
 - Launcher &raquo; [Murine Launcher](https://www.murinelauncher.app/).
 - Mail &raquo; [Thunderbird](https://www.thunderbird.net).
 - Messenger &raquo; [Signal](https://signal.org).
@@ -45,7 +45,7 @@ Nog meer alernatieven die ik gebruik.
 En alternatieven die ik (nog) niet direct zelf gebruik, maar goed om te bewaren.
 
 - [Audile](https://github.com/aleksey-saenko/MusicRecognizer)
-- [FlorisBoard](https://florisboard.org/) &raquo; Nog niet af genoeg, gebruik nu [FUTO Keyboard](https://keyboard.futo.org/).
+- [FlorisBoard](https://florisboard.org/) &raquo; Nog niet af genoeg.
 - [FossWallet](https://github.com/SeineEloquenz/fosswallet) &raquo; Was al over gegaan naar [Catima](https://catima.app/) en dat bevalt eigenlijk prima, ofschoon ik het eigenlijk nooit gebruik.
 - [Memories](https://memories.gallery/)
 
